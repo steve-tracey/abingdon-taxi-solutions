@@ -1,9 +1,5 @@
-# AI TrustBOM unsigned approval template
-# Run `trustbom scan`, review trust/card.md and its cited evidence, then
-# run `trustbom propose` to write the proposal. Do not edit
-# hashes by hand; a CODEOWNER other than the author approves the pull request.
-# approved_graph_sha: <full reviewed graph fingerprint (64 lowercase hex characters)>
-# approved_by: <Trust reviewer>
-# approved_at: <ISO-8601 timestamp with offset>
-# high_risk: <yes|no>   (EU AI Act: is this a high-risk AI system?)
-# article_50: <yes|no>  (EU AI Act: do the Article 50 transparency duties apply?)
+approved_graph_sha: 5832cdd3d139f36590829ca203c74a7bcd1234d59f5e99ab5c4a108e5ff21991
+approved_by: "steve@traceys.org.uk"
+approved_at: 2026-12-04T16:36:29Z
+high_risk: no
+article_50: yes
